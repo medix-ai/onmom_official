@@ -1,5 +1,5 @@
 # macOS
 .DS_Store
 
-# 대용량 원본 영상 (웹 배포에는 screens/demo.mp4 압축본을 사용)
+# 대용량 원본 영상 (저장소에 포함하지 않음)
 *.mov

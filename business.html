@@ -3,17 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>온맘 - 비즈니스 모델</title>
-  <meta name="description" content="산모는 무료, 산후조리원이 비용을 지불하는 B2B 구독 모델. 퇴소 후 회복 지원 서비스를 조리원에 제공하고 지역 공공으로 확장하는 온맘의 사업 구조." />
+  <title>포맘 ForMom - 비즈니스 모델</title>
+  <meta name="description" content="산모는 무료, 기관이 비용을 내는 B2B 구독 모델. 퇴소 후 회복 지원 서비스를 조리원에 제공하고 지역 공공으로 확장하는 포맘의 사업 구조." />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="온맘 - 비즈니스 모델" />
-  <meta property="og:description" content="산모는 무료, 산후조리원이 비용을 지불하는 B2B 구독 모델. 조리원에서 시작해 지역사회로 확장합니다." />
+  <meta property="og:title" content="포맘 ForMom - 비즈니스 모델" />
+  <meta property="og:site_name" content="포맘 ForMom" />
+  <meta property="og:description" content="산모는 무료, 기관이 비용을 내는 B2B 구독 모델. 조리원에서 시작해 지역사회로 확장합니다." />
   <meta property="og:url" content="https://onmoom.com/business.html" />
-  <meta property="og:image" content="https://onmoom.com/onmom_logo.png" />
-  <meta name="theme-color" content="#FB6F6F" />
+  <meta property="og:image" content="https://onmoom.com/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#EE7F7A" />
   <link rel="canonical" href="https://onmoom.com/business.html" />
-  <link rel="icon" type="image/png" href="onmom_logo.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" as="style" crossorigin
@@ -74,7 +80,7 @@
       color: var(--coral); margin-bottom: 3px;
     }
 
-    /* 흐름도: 조리원 ⇄ 온맘 → 산모 */
+    /* 흐름도: 조리원 ⇄ 포맘 → 산모 */
     .flow-model { display: grid; gap: 12px; margin-top: 8px; }
     .flow-pair { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; }
     .flow-box {
@@ -205,6 +211,27 @@
       margin-top: 16px; padding: 12px 14px; background: #F4F5F7; border-radius: 10px;
     }
 
+    /* 자체 설문 근거 */
+    .survey-line {
+      background: var(--coral-tint); border-radius: 14px; padding: 14px 16px;
+      font-size: 14px; color: var(--text-body); margin-bottom: 18px; line-height: 1.6;
+    }
+    .survey-line b { color: var(--coral-deep); font-size: 16px; }
+    .survey-line small { color: var(--text-sub); font-size: 12.5px; }
+    .survey-line .dot { margin: 0 6px; color: var(--text-sub); }
+
+    /* 해외 레퍼런스 */
+    .ref-grid { display: grid; gap: 12px; }
+    .ref {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 18px 16px;
+      display: flex; flex-direction: column; gap: 3px;
+    }
+    .ref-k { font-size: 12px; font-weight: 700; color: var(--text-sub); }
+    .ref-n { font-size: 15px; font-weight: 800; color: var(--text-strong); }
+    .ref-v { font-size: 26px; font-weight: 800; color: var(--coral); line-height: 1.2; margin-top: 2px; }
+    .ref-d { font-size: 12.5px; color: var(--text-body); line-height: 1.5; }
+
     @media (max-width: 380px) {
       .biz-hero h1 { font-size: 26px; }
       .price-nums { grid-template-columns: 1fr; }
@@ -221,6 +248,7 @@
       .quote-box { font-size: 19px; padding: 24px 28px; }
 
       .why-pay { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .pub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .stage { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .mkt { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -240,6 +268,7 @@
       .biz-h2 { font-size: 28px; }
       .biz-lead { font-size: 16.5px; max-width: 46em; }
       .bullet-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .ref-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
       .bullet-list li { font-size: 15px; padding: 18px 20px; }
       .flow-model { max-width: 760px; margin-left: auto; margin-right: auto; }
       .road { max-width: 760px; margin: 0 auto; }
@@ -254,9 +283,8 @@
   <!-- HEADER -->
   <header class="site-header" id="siteHeader">
     <div class="shell header-inner">
-      <a class="brand" href="index.html" aria-label="온맘 홈">
-        <img src="onmom_logo.png" alt="온맘 로고" class="brand-logo" />
-        <span class="brand-name">온맘</span>
+      <a class="brand" href="index.html" aria-label="포맘 홈">
+        <img src="assets/formom-logo.png" alt="포맘 ForMom" class="brand-logo" width="225" height="120" />
       </a>
       <nav class="header-nav" aria-label="주요 메뉴">
         <a class="nav-link" href="index.html">서비스 소개</a>
@@ -269,10 +297,10 @@
     <!-- HERO -->
     <section class="biz-hero">
       <div class="shell">
-        <span class="eyebrow">Business Model · 2026</span>
+        <span class="eyebrow">Business Model · 2027</span>
         <h1>집으로 가져가는<br /><span class="accent">산후조리원</span></h1>
         <p>조리원 퇴소 후 사라지는 산모의 회복 관리를<br />조리원·지역 보건소와 함께 이어갑니다</p>
-        <p class="meta">온맘(Onmom) · Postpartum Recovery Platform</p>
+        <p class="meta">포맘(ForMom) · Postpartum Recovery Platform</p>
       </div>
     </section>
 
@@ -281,19 +309,19 @@
       <div class="shell">
         <span class="sec-no"><b>00</b>EXECUTIVE SUMMARY</span>
         <div class="quote-box">
-          온맘은 조리원에서 받던 케어를 퇴소 후 집에서 그대로 이어가는
+          포맘은 조리원에서 받던 케어를 퇴소 후 집에서 그대로 이어가는
           산후 회복 지원 서비스입니다
         </div>
         <p class="biz-lead">
-          산모는 <b>무료</b>로 사용하고, 비용을 지불하는 고객은 <b>산후조리원</b>입니다
-          조리원은 새로운 인력을 채용하거나 앱을 개발하지 않고도 퇴소 후 회복 지원 서비스를 제공할 수 있습니다
+          산모는 <b>무료</b>로 사용하고, 비용을 지불하는 고객은 <b>산후조리원</b>입니다<br />
+          조리원은 새로운 인력을 채용하거나 앱을 개발하지 않고도 퇴소 후 회복 지원 서비스를 제공할 수 있습니다<br />
           <b>B2B 구독 → B2G</b> 순으로, 민간에서 사업성을 검증하고 공공으로 확장합니다
         </p>
         <ul class="bullet-list">
           <li>
             <span class="k">핵심 차별화</span>
-            위험 신호는 AI가 아닌 <b>규칙 엔진</b>이 공식 의료 안내(출처 표시)로 판정합니다
-            진단·점수 없이 병원·119·상담 전화 연결까지만 해 의료기기 규제 범위 밖입니다
+            위험 신호는 AI가 아닌 <b>규칙 엔진</b>이 공식 의료 안내(출처 표시)로 판정합니다<br />
+            진단·점수 없이 병원·119·상담 전화 연결까지만 하는 <b>웰니스 서비스</b>입니다
           </li>
           <li>
             <span class="k">1차 고객 (Beachhead)</span>
@@ -301,7 +329,7 @@
           </li>
           <li>
             <span class="k">현재 상태</span>
-            <b>onmomcare.app</b> 시범 서비스 운영 중 · 경희의료원 · 강동경희대병원과 PoC 진행 중
+            <b>onmomcare.app</b> 시범 서비스 운영 중 · 수도권 대학병원 2곳 산부인과 교수진 의료 자문
           </li>
         </ul>
       </div>
@@ -314,8 +342,8 @@
         <h2 class="biz-h2">조리원 평균 12.6일, 회복은 12주 이상</h2>
         <p class="biz-lead">
           산후조리원 평균 이용 기간은 <b>12.6일</b>이지만, ACOG가 권고하는 회복 기간은
-          <b>산후 12주 이상</b>입니다 그 사이 약 5개월의 관리 공백이 생기고,
-          “지금 병원에 가야 할까?”에 답을 찾는 과정은 여전히 산모의 몫으로 남습니다
+          <b>산후 12주 이상</b>입니다<br />
+          그 사이 10주 넘게 관리 공백이 생기고, “지금 병원에 가야 할까?”에 답을 찾는 과정은 여전히 산모의 몫으로 남습니다
         </p>
         <div class="pub-grid">
           <div class="pub">
@@ -342,7 +370,7 @@
       <div class="shell">
         <span class="sec-no"><b>02</b>WHO PAYS - 누가 돈을 내는가</span>
         <h2 class="biz-h2">산모는 무료로, 산후조리원이 비용을 지불합니다</h2>
-        <p class="biz-lead">온맘은 산후조리원에 퇴소 후 회복 지원 서비스를 제공하는 B2B 구독 모델입니다</p>
+        <p class="biz-lead">포맘은 산후조리원에 퇴소 후 회복 지원 서비스를 제공하는 B2B 구독 모델입니다</p>
 
         <div class="flow-model">
           <div class="flow-pair">
@@ -355,14 +383,14 @@
               <span>← 서비스</span>
             </div>
             <div class="flow-box">
-              <b>온맘</b>
+              <b>포맘</b>
               <small>회복 지원 플랫폼</small>
             </div>
           </div>
           <p class="flow-down">↓ 조리원을 통해 퇴소 산모에게 서비스 제공</p>
           <div class="flow-user">
             <b>퇴소 산모</b>
-            <small>별도 이용료 없이 온맘 이용</small>
+            <small>별도 이용료 없이 포맘 이용</small>
           </div>
         </div>
       </div>
@@ -375,6 +403,12 @@
         <p class="biz-lead">
           조리원은 새로운 인력을 채용하거나 앱을 개발하지 않고도
           퇴소 후 회복 지원 서비스를 제공할 수 있습니다
+        </p>
+        <p class="survey-line">
+          <b>85.7%</b> 병원·조리원·지자체가 비용을 내면 쓰겠다
+          <span class="dot">·</span>
+          <b>76.2%</b> 기록 요약을 산부인과 진료에 쓰겠다
+          <small>(팀 자체 설문 2026.11, 소표본)</small>
         </p>
         <div class="why-pay">
           <div class="why-card">
@@ -393,10 +427,44 @@
       </div>
     </section>
 
+    <!-- 03.5 해외 레퍼런스 -->
+    <section class="biz-sec">
+      <div class="shell">
+        <span class="sec-no"><b>04</b>해외 레퍼런스</span>
+        <h2 class="biz-h2">기관·보험·정부가 산후 관리 비용을 내는 구조는 이미 있습니다</h2>
+        <div class="ref-grid">
+          <div class="ref">
+            <span class="ref-k">미국 · 병원 도입</span>
+            <b class="ref-n">Babyscripts</b>
+            <span class="ref-v">64%</span>
+            <span class="ref-d">산후 60일 검진 완료율 (대조군 44%)</span>
+          </div>
+          <div class="ref">
+            <span class="ref-k">미국 · 보험사·고용주 지불</span>
+            <b class="ref-n">Pomelo Care</b>
+            <span class="ref-v">$1.7B</span>
+            <span class="ref-d">기업가치(2026.1), 미국 출생 약 7% 지원</span>
+          </div>
+          <div class="ref">
+            <span class="ref-k">일본 · 지자체 도입</span>
+            <b class="ref-n">母子モ</b>
+            <span class="ref-v">760+</span>
+            <span class="ref-d">도입 지자체, 주민은 무료</span>
+          </div>
+          <div class="ref">
+            <span class="ref-k">대만 · 정부 재원</span>
+            <b class="ref-n">국민건강서</b>
+            <span class="ref-v">2회</span>
+            <span class="ref-d">산후 건강관리 공공 보조 (우울 척도 포함)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 04 Revenue -->
     <section class="biz-sec">
       <div class="shell">
-        <span class="sec-no"><b>04</b>Revenue Model</span>
+        <span class="sec-no"><b>05</b>Revenue Model</span>
         <h2 class="biz-h2">산후조리원에서 시작해, 지역사회로 확장합니다</h2>
 
         <div class="price-grid">
@@ -433,25 +501,25 @@
     <!-- 05 시장 규모 -->
     <section class="biz-sec">
       <div class="shell">
-        <span class="sec-no"><b>05</b>시장 규모</span>
+        <span class="sec-no"><b>06</b>시장 규모</span>
         <h2 class="biz-h2">산후조리원에서 시작해, 전국 산모의 회복 관리로</h2>
         <p class="biz-lead">큰 시장은 장기 기회로, 실제 매출은 계약 가능한 고객 수로 계산했습니다</p>
 
         <div class="mkt">
           <div class="mkt-card mkt-1">
-            <span class="mkt-k">장기 잠재시장</span>
-            <p class="mkt-v">38.2억 원</p>
-            <p class="mkt-d">연간 출생아 254,341명 × 산모당 1.5만 원 (구독 기준)</p>
-            <p class="mkt-note">부가 수익 포함 시 최대 127.2억 원 (산모당 5만 원)</p>
+            <span class="mkt-k">TAM · 산후조리 소비시장</span>
+            <p class="mkt-v">6,230억 원</p>
+            <p class="mkt-d">출생아 254,341명 × 조리원 이용률 85.5% × 평균 지출 286.5만 원</p>
+            
           </div>
           <div class="mkt-card mkt-2">
-            <span class="mkt-k">초기 B2B 시장</span>
-            <p class="mkt-v">17.2억 원</p>
-            <p class="mkt-d">전국 산후조리원 477곳 × 월 30만 원 × 12개월</p>
+            <span class="mkt-k">SAM · 기관 구독시장</span>
+            <p class="mkt-v">45.4억 원</p>
+            <p class="mkt-d">산후조리원 480곳 + 방문 건강관리 제공기관 780곳 × 월 30만 원 × 12개월</p>
             <p class="mkt-note">전체 기관 구독 가정</p>
           </div>
           <div class="mkt-card mkt-3">
-            <span class="mkt-k">3년 차 목표</span>
+            <span class="mkt-k">SOM · 2029년 목표</span>
             <p class="mkt-v">3.06억 원</p>
             <p class="mkt-d">조리원 60곳 × 연 360만 원 + 공공계약 3건 × 3천만 원</p>
             <p class="mkt-note">1년 차 10곳 → 2년 차 30곳 → 3년 차 60곳 (목표 가정)</p>
@@ -463,7 +531,7 @@
           조리원 B2B 유료 검증 → 지역 산후관리 B2G 계약 → 전국 산모 대상 회복 지원
         </p>
         <p class="foot-note">
-          출처 · 국가데이터처 2025년 출생통계(254,341명) · 단가·계약 수·목표는 온맘 자체 가정입니다
+          출처 · 보건복지부 2024 산후조리 실태조사 · 국가데이터처 2025 출생통계 · 산후조리원 현황(2026.6) · 2025 사회서비스 품질평가 단가·계약 수는 팀 가정입니다
         </p>
       </div>
     </section>
@@ -471,7 +539,7 @@
     <!-- 06 공공 가치 -->
     <section class="biz-sec">
       <div class="shell">
-        <span class="sec-no"><b>06</b>공공 가치</span>
+        <span class="sec-no"><b>07</b>공공 가치</span>
         <h2 class="biz-h2">산후조리원이 닿지 않는 곳에도 회복 관리는 필요합니다</h2>
 
         <div class="pub-grid">
@@ -493,7 +561,7 @@
         </div>
 
         <p class="biz-lead" style="margin-top:20px; font-weight:700; color:var(--text-strong);">
-          퇴소 후 관리 공백은 개인이 아니라 공공 서비스의 공백입니다
+          퇴소 후 관리 공백은 개인이 아니라 공공 서비스의 공백입니다<br />
           조리원이 없는 지역에도, 조리원을 나온 산모에게도 ‘가져갈 조리원’이 필요합니다
         </p>
       </div>
@@ -502,7 +570,7 @@
     <!-- 07 확장 -->
     <section class="biz-sec">
       <div class="shell">
-        <span class="sec-no"><b>07</b>Product Expansion</span>
+        <span class="sec-no"><b>08</b>Product Expansion</span>
         <h2 class="biz-h2">신생아실까지 집으로</h2>
         <p class="biz-lead">엄마 → 아기 → 가족으로 이어지는 엄마의 회복 졸업 과정</p>
 
@@ -541,7 +609,7 @@
     <!-- 08 Roadmap -->
     <section class="biz-sec">
       <div class="shell">
-        <span class="sec-no"><b>08</b>Growth Roadmap</span>
+        <span class="sec-no"><b>09</b>Growth Roadmap</span>
         <h2 class="biz-h2">민간에서 사업성을 검증하고, 공공으로 확장합니다</h2>
         <div class="road">
           <div class="road-item">
@@ -575,7 +643,7 @@
         </div>
 
         <div class="cta-row" style="margin-top:32px; justify-content:center;">
-          <a class="btn btn-primary" href="mailto:inmani1555@gmail.com?subject=온맘%20기관·파트너%20문의">기관 · 파트너 문의</a>
+          <a class="btn btn-primary" href="mailto:inmani1555@gmail.com?subject=포맘%20기관·파트너%20문의">기관 · 파트너 문의</a>
           <a class="btn btn-tint" href="index.html">서비스 소개 보기</a>
         </div>
       </div>
@@ -586,20 +654,19 @@
   <footer class="site-footer">
     <div class="shell">
       <div class="foot-brand">
-        <img src="onmom_logo.png" alt="" class="foot-logo" />
-        <span>온맘</span>
+        <img src="assets/formom-logo.png" alt="포맘 ForMom" class="foot-logo" width="225" height="120" />
       </div>
-      <p class="partner-line">경희의료원 · 강동경희대병원과 PoC 진행 중</p>
+      <p class="partner-line">수도권 대학병원 2곳 산부인과 교수진 의료 자문</p>
       <p class="disclaimer">
         본 문서의 시장 규모·수익 목표치는 공개 데이터 기반 추정치이며 실제와 다를 수 있습니다<br />
-        온맘은 의료기기가 아니며, 제공되는 정보는 참고용입니다
+        포맘은 의료기기가 아니며, 제공되는 정보는 참고용입니다
       </p>
       <p class="foot-links">
         <a href="https://onmomcare.app" target="_blank" rel="noopener">웹앱 열기</a>
         <span class="dot">·</span>
         <a href="index.html">서비스 소개</a>
       </p>
-      <p class="copyright">© 2026 Onmom. All rights reserved.</p>
+      <p class="copyright">© 2026 ForMom. All rights reserved.</p>
     </div>
   </footer>
 

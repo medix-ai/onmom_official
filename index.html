@@ -3,19 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>온맘 - 집으로 가져가는 산후조리원</title>
-  <meta name="description" content="조리원에서 받던 케어를 퇴소 후 집에서 그대로 이어가는 산후 회복 서비스. 위험 신호 체크, 주차별 회복 운동, 마음 체크, 지원사업 매칭을 설치 없이 웹에서 바로 이용하세요." />
+  <title>포맘 ForMom - 집으로 가져가는 산후조리원</title>
+  <meta name="description" content="조리원을 나온 날부터 회복이 끝날 때까지. 증상을 기록하면 공식 산후 지침으로 만든 규칙이 지금 병원에 가야 하는지 알려 주고, 주차에 맞는 운동과 마음 체크, 지원사업까지 한 곳에서 이어 줍니다." />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="온맘 - 집으로 가져가는 산후조리원" />
-  <meta property="og:description" content="조리원에서 받던 케어를 퇴소 후 집에서 그대로. 위험 신호 체크부터 병원·119 연결까지, 설치 없이 바로 쓰는 산후 회복 서비스." />
+  <meta property="og:site_name" content="포맘 ForMom" />
+  <meta property="og:title" content="포맘 ForMom - 집으로 가져가는 산후조리원" />
+  <meta property="og:description" content="조리원을 나온 날부터 회복이 끝날 때까지. 위험 신호 체크, 주차별 회복 운동, 마음 체크, 지원사업을 설치 없이 한 곳에서." />
   <meta property="og:url" content="https://onmoom.com/" />
-  <meta property="og:image" content="https://onmoom.com/onmom_logo.png" />
-  <meta name="theme-color" content="#FB6F6F" />
+  <meta property="og:image" content="https://onmoom.com/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#EE7F7A" />
 
   <link rel="canonical" href="https://onmoom.com/" />
-  <link rel="icon" type="image/png" href="onmom_logo.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
   <!-- Pretendard -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -61,16 +68,16 @@
         <path d="M8.2 10.2V7.6a3.8 3.8 0 0 1 7.6 0v2.6"/>
         <path d="M12 14v2.4"/>
       </symbol>
-      <symbol id="ic-check" viewBox="0 0 24 24">
+      <symbol id="ic-rule" viewBox="0 0 24 24">
         <path d="m4.5 12.6 2 2 3.4-3.6M4.5 6.6l2 2L9.9 5M4.5 18.6l2 2 3.4-3.6"/>
         <path d="M13.4 6.6h6.1M13.4 12.6h6.1M13.4 18.6h6.1"/>
       </symbol>
-      <symbol id="ic-home" viewBox="0 0 24 24">
-        <path d="M4 10.4 12 4l8 6.4V19a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 19Z"/>
-        <path d="M9.6 20.4v-6h4.8v6"/>
-      </symbol>
       <symbol id="ic-arrow" viewBox="0 0 24 24">
         <path d="M4.5 12h15M13.5 6l6 6-6 6"/>
+      </symbol>
+      <symbol id="ic-award" viewBox="0 0 24 24">
+        <circle cx="12" cy="9.2" r="5.6"/>
+        <path d="m8.6 14.2-1.4 6.2 4.8-2.4 4.8 2.4-1.4-6.2"/>
       </symbol>
     </defs>
   </svg>
@@ -78,20 +85,19 @@
   <!-- ================= HEADER ================= -->
   <header class="site-header" id="siteHeader">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="온맘 홈">
-        <img src="onmom_logo.png" alt="온맘 로고" class="brand-logo" />
-        <span class="brand-name">온맘</span>
+      <a class="brand" href="#top" aria-label="포맘 홈">
+        <img src="assets/formom-logo.png" alt="포맘 ForMom" class="brand-logo" width="225" height="120" />
       </a>
       <nav class="header-nav" aria-label="주요 메뉴">
         <div class="nav-menu">
           <a class="nav-link" href="#problem">문제</a>
           <a class="nav-link" href="#solution">해결</a>
           <a class="nav-link" href="#features">핵심 기능</a>
-          <a class="nav-link" href="#safety">안전 설계</a>
-          <a class="nav-link" href="#clinical">의료 협력</a>
+          <a class="nav-link" href="#proof">검증</a>
+          <a class="nav-link" href="#clinical">의료 자문</a>
         </div>
         <a class="nav-link" href="business.html">사업 소개</a>
-        <a class="btn btn-mini" href="https://onmomcare.app" target="_blank" rel="noopener">웹앱 열기</a>
+        <a class="btn btn-mini" href="https://onmomcare.app" target="_blank" rel="noopener">바로 써보기</a>
       </nav>
     </div>
   </header>
@@ -102,37 +108,37 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="shell">
         <div class="hero-copy reveal">
-          <span class="eyebrow">AI 산후 회복 관리 플랫폼</span>
+          <span class="eyebrow"><svg class="icn icn-sm"><use href="#ic-award"/></svg> 2026 GovTech 창업경진대회 최우수상</span>
           <h1 id="hero-title" class="hero-title">
-            집으로 가져가는<br /><span class="accent">산후조리원</span>, 온맘
+            집으로 가져가는<br /><span class="accent">산후조리원</span>, 포맘
           </h1>
           <p class="hero-sub">
-            조리원에서 받던 케어를 <b>퇴소 후 집에서 그대로</b> 이어갑니다<br />
-            위험 신호 체크부터 병원·119 연결까지,
-            설치 없이 바로 쓰는 산후 회복 서비스
+            조리원을 나온 날부터 회복이 끝날 때까지<br />
+            증상을 기록하면 공식 산후 지침으로 만든 규칙이 <b>지금 병원에 가야 하는지</b> 알려 주고,
+            주차에 맞는 운동과 마음 체크, 지원사업까지 한 곳에서 이어 줍니다
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="https://onmomcare.app" target="_blank" rel="noopener">
-              온맘 바로 써보기
+              포맘 바로 써보기
             </a>
             <a class="btn btn-tint" href="#solution">서비스 둘러보기</a>
           </div>
           <p class="store-hint">
             <b>onmomcare.app</b> · 설치 없이 폰 · 태블릿 · PC에서 바로
           </p>
-          <p class="partner-line"><b>경희의료원</b> · <b>강동경희대병원</b>과 PoC 진행 중</p>
+          <p class="partner-line">수도권 대학병원 2곳 산부인과 교수진 의료 자문</p>
         </div>
 
         <div class="reveal phone-wrap">
           <div class="phone has-shot">
-            <img class="phone-shot" src="screens/web-home.jpg"
-              alt="온맘 홈 화면 - 산후 14일차 회복 신호등과 회복 지표" width="780" height="1688" loading="eager" />
+            <img class="phone-shot" src="screens/app-home.jpg"
+              alt="포맘 홈 화면 - 산후 40일차 회복 신호등과 회복 지표" width="780" height="1688" loading="eager" />
           </div>
         </div>
 
         <p class="trust-line reveal">
-          근거 · 임산부수첩 2023 · ACOG · WHO · NICE NG194
-          <span class="dot">·</span> <b>온맘은 진단하지 않습니다</b>
+          근거 · CDC Hear Her · AWHONN POST-BIRTH · NICE NG194 · WHO · 임산부수첩
+          <span class="dot">·</span> <b>포맘은 진단하지 않습니다</b>
         </p>
       </div>
     </section>
@@ -142,15 +148,12 @@
       <div class="shell">
         <span class="section-tag">THE CARE GAP</span>
         <h2 id="s2-title" class="section-title reveal">
-          조리원 퇴소 2주차, 새벽 3시
+          조리원은 평균 12.6일,<br />엄마의 회복은 그 뒤에도 계속됩니다
         </h2>
-
-        <div class="quotes reveal">
-          <p class="quote-bubble">오로가 다시 늘었어요…</p>
-          <p class="quote-bubble right">조리원은 이미 나왔고, 병원은 문을 닫았고…</p>
-          <p class="quote-bubble">지금 응급실에 가야 하나요, 아침까지 기다려도 되나요?</p>
-        </div>
-        <p class="quote-punch reveal">“언제 병원에 가야 하나요?”</p>
+        <p class="lead reveal">
+          출산 후 회복에는 12주 이상이 걸리지만(ACOG 권고), 조리원을 나온 뒤에는
+          오로, 발열, 통증 같은 변화를 <b>산모가 혼자 보고 판단해야 합니다</b>
+        </p>
 
         <div class="card gap-stat reveal">
           <div class="gap-stat-item">
@@ -164,38 +167,26 @@
           </div>
         </div>
 
-        <div class="card timeline reveal">
-          <div class="tl-track">
-            <span class="tl-node">출산</span>
-            <span class="tl-seg">조리원 12.6일</span>
-            <span class="tl-node">→</span>
-            <span class="tl-seg gap">약 5개월 관리 공백</span>
-            <span class="tl-node">→</span>
-            <span class="tl-seg">회복 완료</span>
-          </div>
-          <p class="tl-caption">
-            조리원을 나서는 순간 관리가 끊깁니다<br />
-            <b>“지금 병원에 가야 할까?”</b>에 답을 찾는 과정은 여전히 산모의 몫입니다
-          </p>
-        </div>
-
-        <h3 class="sub-head reveal">혼자 판단하기엔, 너무 중요한 문제들입니다</h3>
         <div class="risk-grid reveal">
           <div class="risk">
             <span class="risk-num">68.5<small>%</small></span>
-            <span class="risk-lbl">산후우울 경험</span>
+            <span class="risk-lbl">출산 후 우울감 경험</span>
+            <span class="risk-note">2023년 출산 산모 기준, 주된 원인 1위는 몸의 변화(88.5%)로 몸과 마음 관리를 따로 볼 수 없습니다</span>
           </div>
           <div class="risk">
-            <span class="risk-num">73.6<small>%</small></span>
-            <span class="risk-lbl">골반저 기능장애 관련 증상 경험</span>
+            <span class="risk-num">73.8<small>%</small></span>
+            <span class="risk-lbl">검증 안 된 정보에 의존</span>
+            <span class="risk-note">퇴소 후 궁금한 것은 검색·맘카페·AI로 해결, 회복 관련 질문이 주 3회 이상인 산모 62.1%</span>
           </div>
           <div class="risk">
-            <span class="risk-num">27<small>%</small></span>
-            <span class="risk-lbl">모성사망 중 출혈</span>
+            <span class="risk-num">78.9<small>%</small></span>
+            <span class="risk-lbl">상담·진료를 미루거나 못 받음</span>
+            <span class="risk-note">‘이 정도로 병원에 가도 되나’ 망설이다 놓치는 순간이 많습니다</span>
           </div>
         </div>
         <p class="source-line reveal">
-          출처 · 보건복지부 2024년 산후조리 실태조사 · Cattani et al., BJOG (2024) · WHO 2025 · ACOG 산모 가이드라인
+          출처 · 보건복지부 「2024년 산후조리 실태조사」(12.6일 · 68.5% · 88.5%) · ACOG
+          <br />73.8% · 62.1% · 78.9%는 팀 자체 맘카페 설문(2026.11, 소표본)
         </p>
       </div>
     </section>
@@ -207,11 +198,42 @@
         <h2 id="s3-title" class="section-title reveal">
           그래서, 조리원을 <span class="accent">집으로</span> 가져갑니다
         </h2>
-        <p class="lead reveal">조리원에서 받던 케어를, 퇴소 후 집에서 그대로 이어갑니다</p>
+        <p class="lead reveal">기존 앱은 ‘아기’를, 조리원은 ‘2주’를 봅니다<br />포맘은 퇴소 후 <b>‘엄마의 회복’</b>을 봅니다</p>
 
-        <div class="map-head reveal">
-          <span class="map-col-a">산후조리원에서 <small>시설 안, 퇴소하면 끝</small></span>
-          <span class="map-col-b">온맘에서 <small>집에서, 매일, 회복이 끝날 때까지</small></span>
+        <div class="table-wrap reveal">
+          <table class="cmp">
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">구분</span></th>
+                <th scope="col">임신·육아 앱</th>
+                <th scope="col">산후도우미 매칭</th>
+                <th scope="col">산후조리원</th>
+                <th scope="col" class="mine">포맘</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">대상</th>
+                <td>태아·아기</td><td>인력 매칭</td><td>산모 + 신생아</td>
+                <td class="mine">산모 본인의 회복</td>
+              </tr>
+              <tr>
+                <th scope="row">시점</th>
+                <td>임신~육아</td><td>방문 기간</td><td>평균 2주</td>
+                <td class="mine">퇴소~산후 12주 이상</td>
+              </tr>
+              <tr>
+                <th scope="row">위험 신호</th>
+                <td>정보 제공</td><td>—</td><td>시설 내 간호사</td>
+                <td class="mine">규칙 판정 → 병원·119 연결</td>
+              </tr>
+              <tr>
+                <th scope="row">의학적 근거</th>
+                <td>콘텐츠</td><td>—</td><td>시설별 상이</td>
+                <td class="mine">공식 지침, 화면에 출처 표시</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
         <ul class="map-list reveal">
@@ -220,7 +242,7 @@
             <span class="map-arrow"><svg class="icn icn-sm"><use href="#ic-arrow"/></svg></span>
             <span class="map-to">
               <b>회복 신호등</b>
-              <small>위험 신호 체크 → 병원 · 119 바로 연결</small>
+              <small>30초 기록 → 다음 행동 안내</small>
             </span>
             <span class="map-badge on">매일 기록</span>
           </li>
@@ -229,7 +251,7 @@
             <span class="map-arrow"><svg class="icn icn-sm"><use href="#ic-arrow"/></svg></span>
             <span class="map-to">
               <b>오늘의 산후 체조</b>
-              <small>분만 방식 × 산후 주차별 맞춤 회복 운동</small>
+              <small>분만 방식 × 산후 주차</small>
             </span>
             <span class="map-badge">주차별 맞춤</span>
           </li>
@@ -238,151 +260,105 @@
             <span class="map-arrow"><svg class="icn icn-sm"><use href="#ic-arrow"/></svg></span>
             <span class="map-to">
               <b>마음 체크</b>
-              <small>하루 한 문항, 필요하면 정신건강복지센터 연계</small>
+              <small>하루 한 문항, 필요하면 상담 전화 안내</small>
             </span>
             <span class="map-badge">하루 한 문항</span>
           </li>
           <li class="map-row">
-            <span class="map-from">산모 교육 · 퇴소 시 지원 안내</span>
+            <span class="map-from">퇴소 교육 · 지원 안내</span>
             <span class="map-arrow"><svg class="icn icn-sm"><use href="#ic-arrow"/></svg></span>
             <span class="map-to">
-              <b>지원사업 매칭</b>
-              <small>내 상황에 맞는 정부 · 지자체 지원사업과 산모 교실</small>
+              <b>지원사업 찾기</b>
+              <small>내 상황과 우리 동네에 맞게</small>
             </span>
             <span class="map-badge">맞춤 추천</span>
           </li>
-          <li class="map-row">
-            <span class="map-from">조리원 동기</span>
-            <span class="map-arrow"><svg class="icn icn-sm"><use href="#ic-arrow"/></svg></span>
-            <span class="map-to">
-              <b>조리원 동기방</b>
-              <small>같은 시기 출산한 산모들과 이어지는 커뮤니티</small>
-            </span>
-            <span class="map-badge soon-badge">오픈 예정</span>
-          </li>
         </ul>
+        <p class="plus-line reveal">
+          <span>함께 제공</span>
+          회복 가이드 8개 주제 · 생활 권고 5장 · 약물·음식 체크 · PDF 진료 리포트 · AI 상담
+        </p>
       </div>
     </section>
 
-    <!-- ================= S4 · 30초 흐름 ================= -->
-    <section class="section" id="how" aria-labelledby="s4-title">
-      <div class="shell">
-        <span class="section-tag">HOW IT WORKS</span>
-        <h2 id="s4-title" class="section-title reveal">
-          30초 체크로, 다음 행동을 안내합니다
-        </h2>
-        <p class="lead reveal">증상을 입력하고 → 안내를 확인하고 → 필요한 도움을 찾습니다</p>
-
-        <div class="steps-grid reveal">
-          <div class="step-card">
-            <span class="step-kicker">STEP 01 · 상태 확인</span>
-            <p class="step-desc">오로, 통증, 발열, 기분 등 증상 체크</p>
-            <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-record.jpg"
-                alt="이상 증상 빠른 기록 화면 - 오로·발열·통증·위험 증상 체크" width="780" height="1688" loading="lazy" />
-            </div>
-          </div>
-          <div class="step-card">
-            <span class="step-kicker">STEP 02 · 가이드 제공</span>
-            <p class="step-desc">사전에 정의된 기준에 따른 주의사항 및 운동 안내</p>
-            <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-analyze.jpg"
-                alt="회복 단계 분석 결과 - 가능·금지 운동과 근거 칩" width="780" height="1688" loading="lazy" />
-            </div>
-          </div>
-          <div class="step-card">
-            <span class="step-kicker">STEP 03 · 기관 연결</span>
-            <p class="step-desc">필요시 의료기관 및 상담 지원 안내</p>
-            <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-redflag.jpg"
-                alt="위험 신호 판정 결과 - 즉시 내원 안내와 119 연락, 근거 출처 표시" width="780" height="1688" loading="lazy" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= S5 · 핵심 기능 4 ================= -->
-    <section class="section alt" id="features" aria-labelledby="s5-title">
+    <!-- ================= S4 · 핵심 기능 ================= -->
+    <section class="section" id="features" aria-labelledby="s4-title">
       <div class="shell">
         <span class="section-tag">CORE FEATURES</span>
-        <h2 id="s5-title" class="section-title reveal">
-          회복의 공백을 채우는 네 가지 핵심 기능
-        </h2>
+        <h2 id="s4-title" class="section-title reveal">회복의 공백을 채우는 네 가지</h2>
 
         <div class="feat-grid reveal">
           <article class="feat">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-home.jpg"
-                alt="회복 신호등 - 해당 없음·살펴볼 신호·병원 확인 신호 3단계" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-redflag.jpg"
+                alt="위험 신호 판정 결과 - 즉시 내원 안내와 출처 표시" width="780" height="1688" loading="lazy" />
             </div>
             <span class="feat-no">01</span>
             <h3>회복 신호등</h3>
-            <p class="feat-sub">위험 신호 체크 → 병원 연결</p>
+            <p class="feat-sub">30초 기록 → 다음 행동 안내</p>
             <ul class="feat-list">
-              <li>위험 신호 규칙 13개, 홈에 3단계 신호등 표시</li>
-              <li>119 · 위기 상담 · 즉시 내원 · 빠른 진료 4단계 안내</li>
-              <li>결과 화면에서 119 · 상담 전화 바로 걸기</li>
+              <li>오로, 발열, 통증(0~10), 위험 증상 14개를 버튼으로 기록</li>
+              <li>위험 신호 규칙 17개가 판정해 119 연락 · 위기 상담 연락 · 즉시 내원 등으로 안내하고, 결과 화면에서 바로 전화</li>
+              <li>홈에 해당 없음 · 살펴볼 신호 · 병원 확인 신호 3단계로 오늘 상태를 표시</li>
             </ul>
             <p class="feat-next"><span>NEXT</span> 가까운 산부인과 지도</p>
           </article>
 
           <article class="feat">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-exercise.jpg"
-                alt="오늘의 운동 - 산후 2주차 제왕절개 기준 가능한 운동" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-exercise.jpg"
+                alt="오늘의 운동 - 산후 주차 기준으로 열린 운동" width="780" height="1688" loading="lazy" />
             </div>
             <span class="feat-no">02</span>
             <h3>오늘의 산후 체조</h3>
             <p class="feat-sub">분만 방식 × 산후 주차</p>
             <ul class="feat-list">
-              <li>주차별 5단계, 자연분만 6주 · 제왕절개 8주 분기</li>
-              <li>산모수첩 기준 금지 3 · 주의 6 동작 필터링</li>
-              <li>위험 신호가 있으면 운동 안내 자동 중단</li>
+              <li>회복 우선기부터 코어 강화까지 주차별 5단계, 자연분만 6주 · 제왕절개 8주로 나눠 운동을 엶</li>
+              <li>산모수첩 항목으로 막는 동작 3개, 주의 동작 6개를 거름</li>
+              <li>위험 신호가 기록되면 운동 안내와 영상 추천을 자동으로 멈춤</li>
             </ul>
             <p class="feat-next"><span>NEXT</span> 오늘의 루틴 · 추천 영상</p>
           </article>
 
           <article class="feat">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-mood.jpg"
+              <img class="phone-shot" src="screens/app-mood.jpg"
                 alt="마음 체크 - 하루 한 문항 질문" width="780" height="1688" loading="lazy" />
             </div>
             <span class="feat-no">03</span>
             <h3>마음 체크</h3>
-            <p class="feat-sub">정신건강복지센터 연계</p>
+            <p class="feat-sub">하루 한 문항</p>
             <ul class="feat-list">
-              <li>하루 한 문항, 7개 질문을 돌아가며</li>
-              <li>14일 중 5번 · 3일 연속 신호 시 홈에 연계 카드</li>
-              <li>자해 생각 체크 시 109 · 1577-0199 즉시 안내</li>
+              <li>우울하냐고 직접 묻지 않고, 7개 질문을 하루에 하나씩 돌아가며 네 · 글쎄요 · 아니요로 답함 (점수는 보이지 않음)</li>
+              <li>14일 중 5번, 또는 3일 연속 신호가 보이면 홈에 상담 전화와 지원사업 카드를 띄움</li>
+              <li>나·아기를 해칠 것 같은 생각을 체크하면 위기 상담 전화를 바로 안내</li>
             </ul>
             <p class="feat-next"><span>NEXT</span> 기관 연동 · 문항 임상 검증</p>
           </article>
 
           <article class="feat">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-support.jpg"
+              <img class="phone-shot" src="screens/app-support.jpg"
                 alt="지원사업 추천 - 정부24 행복출산과 영역별 체크리스트" width="780" height="1688" loading="lazy" />
             </div>
             <span class="feat-no">04</span>
-            <h3>지원사업 매칭</h3>
-            <p class="feat-sub">정부 · 지자체 지원사업 안내</p>
+            <h3>지원사업 찾기</h3>
+            <p class="feat-sub">내 상황에 맞게</p>
             <ul class="feat-list">
-              <li>16문항 체크로 6개 영역 사업 20개 추천</li>
-              <li>정부24 행복출산 원스톱 연결</li>
-              <li>회복 가이드 8장 · 생활 권고 5장</li>
+              <li>6개 영역 16문항을 체크하면 맞는 공공 지원사업을 추천, 정부24 행복출산 원스톱 연결</li>
+              <li>시·도, 시·군·구를 고르면 정부24 임신·출산 사업 약 1,000건 중 우리 동네 사업을 보여 줌</li>
             </ul>
-            <p class="feat-next"><span>NEXT</span> 거주 지역 맞춤 매칭 · 산모 교실</p>
+            <p class="feat-next"><span>NEXT</span> 산모 교실 연계</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= S6 · 실제 화면 ================= -->
-    <section class="section showcase" id="screens" aria-labelledby="s6-title">
+    <!-- ================= S5 · 실제 화면 ================= -->
+    <section class="section alt showcase" id="screens" aria-labelledby="s5-title">
       <div class="shell">
         <span class="section-tag">실제 화면</span>
-        <h2 id="s6-title" class="section-title reveal">손 안의 산후 회복 코치</h2>
+        <h2 id="s5-title" class="section-title reveal">손 안의 산후 회복 코치</h2>
         <p class="lead reveal">
           <a class="inline-link" href="https://onmomcare.app" target="_blank" rel="noopener">onmomcare.app</a>에서
           지금 바로 확인할 수 있는 실제 화면입니다
@@ -391,61 +367,67 @@
         <div class="showcase-scroll reveal">
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-home.jpg" alt="홈 - 회복 신호등" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-home.jpg" alt="홈 - 회복 신호등" width="780" height="1688" loading="lazy" />
             </div>
             <p class="shot-cap"><b>회복 신호등</b>3단계 신호와<br />회복 지표</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-record.jpg" alt="이상 증상 빠른 기록" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-record.jpg" alt="이상 증상 빠른 기록" width="780" height="1688" loading="lazy" />
             </div>
-            <p class="shot-cap"><b>이상 증상 기록</b>오로·발열·통증·<br />위험 증상 체크</p>
+            <p class="shot-cap"><b>이상 증상 기록</b>오로·발열·통증·<br />위험 증상 14개</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-redflag.jpg" alt="위험 신호 판정 결과" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-redflag.jpg" alt="즉시 내원 안내" width="780" height="1688" loading="lazy" />
             </div>
             <p class="shot-cap"><b>즉시 내원 안내</b>119 연락과<br />근거 출처 표시</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-analyze.jpg" alt="회복 단계 분석" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-analyze.jpg" alt="회복 단계 분석" width="780" height="1688" loading="lazy" />
             </div>
-            <p class="shot-cap"><b>회복 단계 분석</b>가능·금지를<br />근거와 함께</p>
+            <p class="shot-cap"><b>회복 단계 분석</b>가능·주의·금지를<br />근거와 함께</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-exercise.jpg" alt="오늘의 운동" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-exercise.jpg" alt="오늘의 운동" width="780" height="1688" loading="lazy" />
             </div>
             <p class="shot-cap"><b>오늘의 산후 체조</b>지금 열린 단계에서<br />주차별 게이팅</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-mood.jpg" alt="마음 체크" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-exercise-stop.jpg" alt="위험 신호 시 운동 추천 멈춤" width="780" height="1688" loading="lazy" />
+            </div>
+            <p class="shot-cap"><b>운동 추천 멈춤</b>위험 신호가 있으면<br />안내를 자동 중단</p>
+          </div>
+          <div class="shot-item">
+            <div class="phone has-shot">
+              <img class="phone-shot" src="screens/app-mood.jpg" alt="마음 체크" width="780" height="1688" loading="lazy" />
             </div>
             <p class="shot-cap"><b>마음 체크</b>하루 한 문항<br />점수 없이 신호만</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-support.jpg" alt="지원사업 추천" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-support.jpg" alt="지원사업 추천" width="780" height="1688" loading="lazy" />
             </div>
-            <p class="shot-cap"><b>지원사업 매칭</b>정부·지자체<br />사업 안내</p>
+            <p class="shot-cap"><b>지원사업 찾기</b>우리 동네<br />공공 사업 안내</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-lifestyle.jpg" alt="생활 권고" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-lifestyle.jpg" alt="생활 권고" width="780" height="1688" loading="lazy" />
             </div>
             <p class="shot-cap"><b>생활 권고</b>수면·영양·정신건강<br />근거 기반</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-guide.jpg" alt="회복 가이드" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-guide.jpg" alt="회복 가이드" width="780" height="1688" loading="lazy" />
             </div>
-            <p class="shot-cap"><b>회복 가이드</b>임산부수첩·ACOG<br />기반 안내</p>
+            <p class="shot-cap"><b>회복 가이드</b>8개 주제<br />출처와 함께</p>
           </div>
           <div class="shot-item">
             <div class="phone has-shot">
-              <img class="phone-shot" src="screens/web-chat.jpg" alt="AI 상담" width="780" height="1688" loading="lazy" />
+              <img class="phone-shot" src="screens/app-chat.jpg" alt="AI 상담" width="780" height="1688" loading="lazy" />
             </div>
             <p class="shot-cap"><b>AI 상담</b>진단·처방이 아닌<br />정보 안내</p>
           </div>
@@ -454,234 +436,181 @@
       </div>
     </section>
 
-    <!-- ================= S7 · 안전 설계 ================= -->
-    <section class="section alt" id="safety" aria-labelledby="s7-title">
+    <!-- ================= S6 · 검증 ================= -->
+    <section class="section" id="proof" aria-labelledby="s6-title">
       <div class="shell">
-        <span class="section-tag">안전 우선 설계</span>
-        <h2 id="s7-title" class="section-title reveal">온맘은 진단하지 않습니다</h2>
-        <p class="lead reveal">
-          검증된 의학적 근거를 바탕으로 정보를 제공하고,
-          의료적 판단이 필요한 순간에는 전문가의 진료를 안내합니다
-        </p>
-
-        <div class="safety-grid reveal">
-          <div class="safety-card">
-            <span class="safety-icon"><svg class="icn icn-lg"><use href="#ic-shield"/></svg></span>
-            <h3>진단 · 처방하지 않음</h3>
-            <p>위험 신호가 보이면 판단 대신 의료진 진료를 안내합니다<br />진단·점수 없이 병원·119·상담 전화 연결까지만 해 의료기기 규제 범위 밖입니다</p>
-          </div>
-          <div class="safety-card">
-            <span class="safety-icon"><svg class="icn icn-lg"><use href="#ic-book"/></svg></span>
-            <h3>가이드라인 기반 규칙</h3>
-            <p>임상 안내는 AI 생성이 아닌 ACOG · 임산부수첩 기반 고정 규칙으로 판정하고, 화면에 출처를 표시합니다</p>
-          </div>
-          <div class="safety-card">
-            <span class="safety-icon"><svg class="icn icn-lg"><use href="#ic-lock"/></svg></span>
-            <h3>개인정보 분리</h3>
-            <p>개인정보 DB를 물리적으로 분리하고, 회복에 필요한 최소 정보만 사용합니다<br />건강 기록은 동의 후에만 국내(서울) 클라우드에 저장합니다</p>
-          </div>
-        </div>
-
-        <div class="banner reveal">
-          위기 표현이 나오면 <b>AI를 거치지 않고</b> 바로 위기 상담 전화를 안내합니다
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= S8 · 검증 ================= -->
-    <section class="section" id="verify" aria-labelledby="s8-title">
-      <div class="shell">
-        <span class="section-tag">VERIFICATION</span>
-        <h2 id="s8-title" class="section-title reveal">위험 신호 안내, 이렇게 확인했습니다</h2>
-
-        <div class="verify-grid reveal">
-          <div class="verify-card">
-            <span class="verify-pill">ISO 기능 정확성 100%</span>
-            <h3>모든 경우를 시험했나요?</h3>
-            <p class="verify-num">36만 <span>가지</span><sup>①</sup></p>
-            <p class="verify-desc">증상과 통증으로 나올 수 있는 모든 경우를 하나도 빠짐없이 시험했어요</p>
-            <span class="verify-ok">정해진 대로 안내하지 않은 경우 0건</span>
-          </div>
-          <div class="verify-card">
-            <span class="verify-pill">공식 지침과 자체 대조</span>
-            <h3>공식 기준을 따르나요?</h3>
-            <p class="verify-num">12 / 18 <span>가지</span><sup>②</sup></p>
-            <p class="verify-desc">미국·영국 공식 기관이 정한 산후 위험 신호를 직접 묻고 안내해요</p>
-          </div>
-          <div class="verify-card">
-            <span class="verify-pill">위험 신호 코드 100% 시험</span>
-            <h3>고쳐도 안전한가요?</h3>
-            <p class="verify-num">3,130 <span>번</span><sup>③</sup></p>
-            <p class="verify-desc">서비스를 고칠 때마다 3,130가지 자동 점검을 모두 통과해야만 반영돼요</p>
-            <span class="verify-ok warn">점검에 걸리면 반영이 자동으로 멈춰요</span>
-          </div>
-        </div>
-
-        <ol class="footnotes reveal">
-          <li><sup>①</sup> 기능 정확성(ISO/IEC 25023) = 1 − 틀린 규칙 0 / 위험 신호 규칙 13. 근거 · 결정표 전수 시험(ISO/IEC/IEEE 29119-4), 증상 8,192 × 통증 11 × 산후 시점 4 = 360,448가지에서 규칙표와 불일치 0건</li>
-          <li><sup>②</sup> 공식 지표가 아닌 개발팀 대조 · CDC Hear Her · AWHONN POST-BIRTH · NICE NG194 신호 18개 목록 기준(ISO/IEC 25023 기능 완전성 67%), 1개는 일부만 확인</li>
-          <li><sup>③</sup> 단위 시험 3,130개 전부 통과 · 분기 커버리지(ISO/IEC/IEEE 29119-4) 위험 신호 코드 52/52 = 100% · 모두 2026년 11월 8일 자체 측정이며, 규칙표의 임상 타당성은 의료진 자문 중입니다</li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= S9 · 실제 작동 ================= -->
-    <section class="section alt" id="status" aria-labelledby="s9-title">
-      <div class="shell">
-        <span class="section-tag">PRODUCT STATUS</span>
-        <h2 id="s9-title" class="section-title reveal">
-          아이디어가 아니라<br /><span class="accent">실제 작동</span>하는 서비스로
+        <span class="section-tag">PROOF</span>
+        <h2 id="s6-title" class="section-title reveal">
+          아이디어가 아니라, <span class="accent">실제 작동하는</span> 서비스입니다
         </h2>
         <p class="lead reveal">
-          <a class="inline-link" href="https://onmomcare.app" target="_blank" rel="noopener">onmomcare.app</a>
-          · 설치 없이 바로 쓰는 모바일 웹앱 · 폰 · 태블릿 · PC · 홈 화면에 앱처럼 설치
+          설치 없이 폰 · 태블릿 · PC에서 쓰는 웹 서비스
+          (<a class="inline-link" href="https://onmomcare.app" target="_blank" rel="noopener">onmomcare.app</a>)로
+          시범 운영 중이며, 같은 코드와 서버로 iOS 앱을 만들고 있습니다
         </p>
 
         <div class="metric-row reveal">
           <div class="metric">
-            <span class="metric-num">24</span>
-            <span class="metric-lbl">구현 화면</span>
+            <span class="metric-num">2026.10</span>
+            <span class="metric-lbl">웹 서비스 시범 공개</span>
           </div>
           <div class="metric">
-            <span class="metric-num">13</span>
+            <span class="metric-num">27<small>개</small></span>
+            <span class="metric-lbl">실제 동작하는 화면</span>
+          </div>
+          <div class="metric">
+            <span class="metric-num">17<small>개</small></span>
             <span class="metric-lbl">위험 신호 판정 규칙</span>
-          </div>
-          <div class="metric">
-            <span class="metric-num">2,700<small>+</small></span>
-            <span class="metric-lbl">배포 전 통과하는 자동 테스트</span>
           </div>
         </div>
 
-        <ol class="milestones reveal">
-          <li class="ms done">
-            <span class="ms-date">2026.09</span>
-            <span class="ms-txt">웹 서비스 개발 착수</span>
-          </li>
-          <li class="ms done">
-            <span class="ms-date">10.24</span>
-            <span class="ms-txt">시범 서비스 공개</span>
-          </li>
-          <li class="ms done">
-            <span class="ms-date">11.06</span>
-            <span class="ms-txt">개인정보 처리방침 · 약관 시행</span>
-          </li>
-          <li class="ms next">
-            <span class="ms-date">NEXT</span>
-            <span class="ms-txt">실제 산모와 시범 운영</span>
-          </li>
-        </ol>
+        <div class="verify-grid reveal">
+          <div class="verify-card">
+            <span class="verify-pill">자체 측정</span>
+            <h3>모든 경우를 시험했나요?</h3>
+            <p class="verify-num">36만 <span>가지</span><sup>①</sup></p>
+            <p class="verify-desc">증상 8,192 × 통증 11 × 산후 시점 4 = 360,448가지 경우를 모두 넣어 시험</p>
+            <span class="verify-ok">규칙표와 다른 안내 0건</span>
+          </div>
+          <div class="verify-card">
+            <span class="verify-pill">공식 지침과 대조</span>
+            <h3>공식 기준을 따르나요?</h3>
+            <p class="verify-num">12 / 18 <span>가지</span><sup>②</sup></p>
+            <p class="verify-desc">CDC Hear Her, AWHONN POST-BIRTH, NICE NG194의 산후 위험 신호 18개 중 12개를 직접 묻고 안내</p>
+            <span class="verify-ok">한 달 새 28% → 67%</span>
+          </div>
+          <div class="verify-card">
+            <span class="verify-pill">배포 전 자동 점검</span>
+            <h3>고쳐도 안전한가요?</h3>
+            <p class="verify-num">3,328 <span>개</span><sup>③</sup></p>
+            <p class="verify-desc">자동 시험을 모두 통과해야만 배포, 실패하면 배포가 자동으로 멈추고 매일 자동 점검</p>
+            <span class="verify-ok warn">위험 신호 코드 분기 100%</span>
+          </div>
+        </div>
 
-        <div class="spec-table reveal">
-          <div class="spec-row">
-            <span class="spec-k">의료 안전 설계</span>
-            <span class="spec-v">위험 신호는 AI가 아닌 규칙 엔진이 공식 의료 안내(출처 표시)로 판정<br />진단·점수 없이 병원·119·상담 전화 연결까지만 해 의료기기 규제 범위 밖</span>
+        <ol class="footnotes reveal">
+          <li><sup>①②</sup> 36만 가지 전수 시험과 12/18은 <b>2026-11-08 팀 자체 측정</b>이며 공식 인증이 아닙니다</li>
+          <li><sup>③</sup> 자동 시험 수는 2026-12-06 기준입니다</li>
+          <li>규칙표의 임상 타당성은 현재 의료진 자문 중입니다</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= S7 · 안전 설계 ================= -->
+    <section class="section alt" id="safety" aria-labelledby="s7-title">
+      <div class="shell">
+        <span class="section-tag">안전 우선 설계</span>
+        <h2 id="s7-title" class="section-title reveal">포맘은 진단하지 않습니다</h2>
+
+        <div class="safety-grid reveal">
+          <div class="safety-card">
+            <span class="safety-icon"><svg class="icn icn-lg"><use href="#ic-rule"/></svg></span>
+            <h3>판정은 규칙이, AI는 설명만</h3>
+            <p>위험 신호, 운동 단계, 마음 체크는 코드에 적힌 규칙이 판정합니다<br />AI는 판정에 들어가지 않고, 기록마다 규칙 판을 함께 저장합니다</p>
           </div>
-          <div class="spec-row">
-            <span class="spec-k">AI 상담</span>
-            <span class="spec-v">Claude(Anthropic) 기반, 대화 내용은 저장하지 않음<br />위기 표현이 나오면 AI를 거치지 않고 바로 위기 상담 전화 안내</span>
+          <div class="safety-card">
+            <span class="safety-icon"><svg class="icn icn-lg"><use href="#ic-book"/></svg></span>
+            <h3>출처를 지어내지 않음</h3>
+            <p>CDC, NICE, WHO, 식약처 등 공식 안내를 근거로 쓰고 화면마다 ‘출처 보기’를 달아 둡니다</p>
           </div>
-          <div class="spec-row">
-            <span class="spec-k">로그인 · 데이터</span>
-            <span class="spec-v">카카오 로그인과 가입 없이 쓰는 게스트 모드<br />건강 기록은 동의 후에만 국내(서울) 클라우드에 저장, 여러 기기에서 이어 쓰기</span>
+          <div class="safety-card">
+            <span class="safety-icon"><svg class="icn icn-lg"><use href="#ic-shield"/></svg></span>
+            <h3>의료기기가 아닌 웰니스 서비스</h3>
+            <p>진단, 병명, 점수를 내지 않고 ‘정상’이라고도 말하지 않습니다<br />애매하면 늘 더 급한 쪽으로 안내합니다</p>
           </div>
-          <div class="spec-row">
-            <span class="spec-k">운영 · 보안</span>
-            <span class="spec-v">자동 테스트를 통과해야만 배포, 매일 자동 점검<br />운영자 화면은 집계 통계만, 관리자 접근 기록은 2년 보관</span>
+          <div class="safety-card">
+            <span class="safety-icon"><svg class="icn icn-lg"><use href="#ic-lock"/></svg></span>
+            <h3>개인정보는 최소로</h3>
+            <p>동의한 뒤에만 서울 리전에 저장합니다<br />AI 상담 대화는 저장하지 않고, 위기 표현에는 AI 대신 고정된 위기 안내를 보여 줍니다</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= S10 · 의료 협력 ================= -->
-    <section class="section" id="clinical" aria-labelledby="s10-title">
+    <!-- ================= S8 · 걸어온 길 ================= -->
+    <section class="section" id="timeline" aria-labelledby="s8-title">
       <div class="shell">
-        <span class="section-tag">CLINICAL PARTNERSHIP</span>
-        <h2 id="s10-title" class="section-title reveal">
-          의료진 자문을 거쳐,<br />실제 산모를 만날 준비를 하고 있습니다
-        </h2>
+        <span class="section-tag">MILESTONES</span>
+        <h2 id="s8-title" class="section-title reveal">지금까지 걸어온 길</h2>
 
-        <div class="poc-card reveal">
-          <span class="poc-badge">PoC 진행 중</span>
-          <h3>경희의료원 · 강동경희대병원</h3>
-          <p>
-            산부인과 의료진과 함께 의학적 콘텐츠와 회복 안내 기준을 검토하고,
-            실제 산모 대상 시범 운영(PoC)을 준비하고 있습니다
-          </p>
-        </div>
+        <ol class="milestones reveal">
+          <li class="ms done">
+            <span class="ms-date">2026.06</span>
+            <span class="ms-txt">iOS 시연용 앱 제작</span>
+          </li>
+          <li class="ms done">
+            <span class="ms-date">2026.09</span>
+            <span class="ms-txt">웹 서비스 첫 배포, 카카오 로그인 · 서버 구축</span>
+          </li>
+          <li class="ms done">
+            <span class="ms-date">10.24</span>
+            <span class="ms-txt">로그인 · 서버 저장을 켠 시범 공개</span>
+          </li>
+          <li class="ms done">
+            <span class="ms-date">2026.11</span>
+            <span class="ms-txt">처리방침 · 약관 시행, AI 상담 시작, 개원의 첨삭 반영</span>
+          </li>
+          <li class="ms done hl">
+            <span class="ms-date">2026</span>
+            <span class="ms-txt">GovTech 창업경진대회 <b>최우수상</b>, 모두의 창업 1라운드 통과</span>
+          </li>
+          <li class="ms now">
+            <span class="ms-date">2026.12</span>
+            <span class="ms-txt">iOS 앱 개발 착수, 서비스명 <b>포맘</b>으로 변경</span>
+          </li>
+        </ol>
+        <p class="source-line reveal">그 밖에 U300 창업유망팀 인증 · KVS 12기 · 상표 · 특허 출원 진행</p>
+      </div>
+    </section>
 
-        <h3 class="sub-head reveal">서울 소재 대학병원 7곳 연계</h3>
-        <ul class="hospital-grid reveal">
-          <li class="hospital lead-h">
-            <img class="h-logo h-tall" src="logos/khmc.png" alt="경희의료원" width="128" height="116" loading="lazy" />
-            <span class="h-tag">PoC</span>
-          </li>
-          <li class="hospital lead-h">
-            <img class="h-logo h-tall" src="logos/khnmc.png" alt="강동경희대학교병원" width="166" height="116" loading="lazy" />
-            <span class="h-tag">PoC</span>
-          </li>
-          <li class="hospital">
-            <img class="h-logo h-wide" src="logos/snuh.png" alt="서울대학교병원" width="527" height="56" loading="lazy" />
-          </li>
-          <li class="hospital">
-            <img class="h-logo h-wide" src="logos/snubh.png" alt="분당서울대학교병원" width="594" height="54" loading="lazy" />
-          </li>
-          <li class="hospital">
-            <img class="h-logo h-wide" src="logos/smc.png" alt="삼성서울병원" width="378" height="56" loading="lazy" />
-          </li>
-          <li class="hospital">
-            <img class="h-logo h-mid" src="logos/guro.png" alt="고려대학교 구로병원" width="213" height="96" loading="lazy" />
-          </li>
-          <li class="hospital">
-            <img class="h-logo h-wide" src="logos/cmc.png" alt="가톨릭대학교 서울성모병원" width="425" height="60" loading="lazy" />
-          </li>
-        </ul>
+    <!-- ================= S9 · 의료 자문 ================= -->
+    <section class="section alt" id="clinical" aria-labelledby="s9-title">
+      <div class="shell">
+        <span class="section-tag">CLINICAL</span>
+        <h2 id="s9-title" class="section-title reveal">의료진과 함께 만듭니다</h2>
 
         <div class="clinical-cards reveal">
           <div class="cl-card">
-            <span class="cl-state done">완료</span>
-            <h4>의료진 자문</h4>
-            <p>의학적 콘텐츠 및 회복 안내 기준 검토</p>
+            <span class="cl-state done">확보</span>
+            <h4>산부인과 교수진 의료 자문</h4>
+            <p><b>수도권 K 의료원 · K 대학교병원</b> 산부인과 교수진의 의료 콘텐츠 자문과 첨삭</p>
           </div>
           <div class="cl-card">
-            <span class="cl-state done">완료</span>
-            <h4>IRB 서류 · 연구계획서</h4>
-            <p>지도교수 컨택 완료, 연구 윤리 절차 준비</p>
+            <span class="cl-state prog">협의 중</span>
+            <h4>병원 내 산모 접점</h4>
+            <p>두 병원 진료 대기 공간에 포스터 · 리플렛 비치</p>
           </div>
           <div class="cl-card">
-            <span class="cl-state prog">진행 중</span>
-            <h4>산모 대상 사용성 조사</h4>
-            <p>병원 진료 대기실 포스터 · 리플렛 게시로 모집</p>
-          </div>
-          <div class="cl-card">
-            <span class="cl-state prog">진행 중</span>
-            <h4>조리원 · 지역 산부인과 협력</h4>
-            <p>퇴소 산모 대상 서비스 제공 가능성 검토</p>
+            <span class="cl-state plan">출시 후</span>
+            <h4>자문 확대</h4>
+            <p>다른 대학병원 의료진으로 자문 범위를 넓힐 예정</p>
           </div>
         </div>
         <p class="source-line reveal">
-          ※ 규칙표의 임상 타당성은 의료진 자문 중이며, 온맘은 정보 제공 서비스로 의학적 진단·처방을 대체하지 않습니다
+          ※ 협력 기관명은 협의 단계라 익명으로 표기했습니다<br />
+          규칙표의 임상 타당성은 의료진 자문 중이며, 포맘은 정보 제공 서비스로 의학적 진단·처방을 대체하지 않습니다
         </p>
       </div>
     </section>
 
-    <!-- ================= S11 · 공공 확장 ================= -->
-    <section class="section alt" id="public" aria-labelledby="s11-title">
+    <!-- ================= S10 · 공공 가치 ================= -->
+    <section class="section" id="public" aria-labelledby="s10-title">
       <div class="shell">
-        <span class="section-tag">PUBLIC VALUE</span>
-        <h2 id="s11-title" class="section-title reveal">
-          산후조리원이 닿지 않는 곳에도<br />회복 관리는 필요합니다
+        <span class="section-tag">B2G PATHWAY</span>
+        <h2 id="s10-title" class="section-title reveal">
+          조리원이 닿지 않는 곳에도<br />‘가져갈 조리원’이 필요합니다
         </h2>
 
         <div class="risk-grid reveal">
           <div class="risk">
             <span class="risk-num">43.2<small>%</small></span>
             <span class="risk-lbl">조리원이 없는 기초지자체</span>
-            <span class="risk-note">가고 싶어도 갈 조리원이 없음</span>
+            <span class="risk-note">가고 싶어도 갈 조리원이 없는 지역의 산모</span>
           </div>
           <div class="risk">
-            <span class="risk-num">477<small>만원</small></span>
+            <span class="risk-num">477<small>만 원</small></span>
             <span class="risk-lbl">서울 조리원 평균 이용료</span>
-            <span class="risk-note">2주 케어가 비싸고, 그마저 끝남</span>
+            <span class="risk-note">2주 케어가 비싸고, 그마저 끝나면 혼자</span>
           </div>
           <div class="risk">
             <span class="risk-num">4.5<small>%</small></span>
@@ -690,28 +619,23 @@
           </div>
         </div>
 
-        <p class="lead reveal">
-          퇴소 후 관리 공백은 개인이 아니라 <b>공공 서비스의 공백</b>입니다<br />
-          조리원이 없는 지역에도, 조리원을 나온 산모에게도 <b class="accent">‘가져갈 조리원’</b>이 필요합니다
-        </p>
-
         <a class="biz-cta reveal" href="business.html">
           <span class="biz-cta-k">BUSINESS MODEL</span>
-          <span class="biz-cta-t">산모는 무료, 산후조리원이 비용을 지불하는 B2B 구독 모델</span>
+          <span class="biz-cta-t">산모는 무료, 기관이 비용을 내는 B2B 구독 모델</span>
           <span class="biz-cta-a">사업 소개 보기 <svg class="icn icn-sm"><use href="#ic-arrow"/></svg></span>
         </a>
       </div>
     </section>
 
-    <!-- ================= S12 · 최종 CTA ================= -->
-    <section class="section final-cta" id="start" aria-labelledby="s12-title">
+    <!-- ================= S11 · 최종 CTA ================= -->
+    <section class="section final-cta" id="start" aria-labelledby="s11-title">
       <div class="shell">
         <span class="launch-badge reveal">시범 서비스 운영 중</span>
-        <h2 id="s12-title" class="final-title reveal">
+        <h2 id="s11-title" class="final-title reveal">
           엄마의 건강이,<br />가족의 건강입니다
         </h2>
         <p class="final-sub reveal">
-          설치 없이 지금 바로 온맘을 열어보세요<br />
+          설치 없이 지금 바로 포맘을 열어보세요<br />
           가입 없이 게스트로도 둘러볼 수 있습니다
         </p>
 
@@ -719,8 +643,8 @@
           onmomcare.app 열기
         </a>
 
-        <a class="btn btn-tint btn-block" href="mailto:inmani1555@gmail.com?subject=온맘%20기관·파트너%20문의">기관 · 파트너 문의</a>
-        <a class="biz-link" href="business.html">온맘 사업 소개 · 비즈니스 모델 보기 →</a>
+        <a class="btn btn-tint btn-block" href="mailto:inmani1555@gmail.com?subject=포맘%20기관·파트너%20문의">기관 · 파트너 문의</a>
+        <a class="biz-link" href="business.html">포맘 사업 소개 · 비즈니스 모델 보기 →</a>
       </div>
     </section>
   </main>
@@ -729,26 +653,24 @@
   <footer class="site-footer">
     <div class="shell">
       <div class="foot-brand">
-        <img src="onmom_logo.png" alt="" class="foot-logo" />
-        <span>온맘</span>
+        <img src="assets/formom-logo.png" alt="포맘 ForMom" class="foot-logo" width="225" height="120" />
       </div>
-      <p class="partner-line">경희의료원 · 강동경희대병원과 PoC 진행 중</p>
+      <p class="partner-line">수도권 대학병원 2곳 산부인과 교수진 의료 자문</p>
       <p class="disclaimer">
-        온맘은 의료기기가 아니며, 제공되는 정보는 참고용입니다<br />
+        포맘은 의료기기가 아닌 웰니스 서비스이며, 제공되는 정보는 참고용입니다<br />
         진단·치료에 관한 판단은 반드시 의료진과 상담하세요<br />
         응급 시 119 또는 가까운 응급실을 이용하세요
       </p>
       <p class="foot-links">
-        <a href="https://onmomcare.app" target="_blank" rel="noopener">웹앱 열기</a>
+        <a href="https://onmomcare.app" target="_blank" rel="noopener">포맘 열기</a>
         <span class="dot">·</span>
         <a href="business.html">사업 소개</a>
       </p>
-      <p class="copyright">© 2026 Onmom. All rights reserved.</p>
+      <p class="copyright">© 2026 ForMom. All rights reserved.</p>
     </div>
   </footer>
 
-  <!-- 하단 고정 CTA (모바일) -->
-  <a class="sticky-cta" href="https://onmomcare.app" id="stickyCta" target="_blank" rel="noopener">온맘 바로 써보기</a>
+  <a class="sticky-cta" href="https://onmomcare.app" id="stickyCta" target="_blank" rel="noopener">포맘 바로 써보기</a>
 
   <script src="main.js"></script>
 </body>
